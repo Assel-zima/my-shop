@@ -1,5 +1,5 @@
 import {
-  BrowserRouter,
+  HashRouter,
   Routes,
   Route,
   Link,
@@ -106,7 +106,7 @@ function NotFound() {
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <nav style={{ display: "flex", gap: "20px", padding: "20px" }}>
         <Link to="/">Home</Link>
         <Link to="/about">About</Link>
@@ -120,7 +120,7 @@ function App() {
         <Route path="/products/:id" element={<ProductDetails />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
-    </BrowserRouter>
+   </HashRouter>
   );
 }
 
